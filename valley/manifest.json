@@ -1,0 +1,21 @@
+{
+  "name": "Valley Companion",
+  "api": 1,
+  "backend": "backend.py",
+  "widgets": ["media"],
+  "game": {"name": "Disney Dreamlight Valley",
+           "processes": ["DisneyDreamlightValley.exe", "Disney Dreamlight Valley.exe"]},
+  "settings": [
+    {"key": "savefolder", "label": "Save folder", "hint": "empty to find it automatically"},
+    {"key": "backupfolder", "label": "Backup folder", "hint": "empty for Documents/ValleyBackups"},
+    {"key": "shotfolder", "label": "Screenshot folder", "hint": "empty for Pictures/Dreamlight Valley"}
+  ],
+  "pages": [
+    {"id": "home", "name": "Home", "file": "Home.qml"},
+    {"id": "today", "name": "Today", "file": "Today.qml"},
+    {"id": "critters", "name": "Critters", "file": "Critters.qml"},
+    {"id": "photos", "name": "Photos", "file": "Photos.qml"},
+    {"id": "backups", "name": "Backups", "file": "Backups.qml"},
+    {"id": "wiki", "name": "Wiki", "file": "Wiki.qml"}
+  ]
+}
