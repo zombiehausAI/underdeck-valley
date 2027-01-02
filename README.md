@@ -36,13 +36,10 @@ Backups go to `ValleyBackups` in your Documents folder, and pictures to `Dreamli
 Pictures folder. Both can be changed, and so can the save folder if it is not found.
 
 ## Install
-There is no release yet, so install from a copy of this repository:
+In Underdeck, open **Customise > Plugins**, choose **Add from GitHub** and type
+`zombiehausAI/underdeck-valley`. Then turn Valley Companion on there.
 
-    git clone https://github.com/zombiehausAI/underdeck-valley
-    cd underdeck-valley
-    ./install.sh
-
-Then restart Underdeck and turn the plugin on under **Customise > Plugins**.
+To install from a copy of this repository instead, run `./install.sh` and restart Underdeck.
 
 Pictures need the game to run as an X11 window, which Proton does by default. With
 `PROTON_ENABLE_WAYLAND` set they will not work.
